@@ -20,23 +20,28 @@ al mismo.
 	Pre:	-
 	Post:	Listará los comandos disponibles.
 	
-# !CREATEROOM <name>
+### !CREATEROOM <name>
 	Pre: 	El usuario NO debe estar en una sala.
 	Post: 	Creará una sala pública con el nombre <name>, y le asignará un 
 			identificador único que será el que emplearán otros usuarios para 
 			unirse.
 	
-# !JOINROOM <id>
+### !JOINROOM <id>
 	Pre: 	La sala <id> debe existir.
 			El usuario no debe estar en una sala.
 	Post: 	Unirá al usuario a la sala <id> e informará a los demás miembros
 	
-# !LEAVEROOM
+### !LEAVEROOM
 	Pre:	El usuario debe estar en una sala.
 	Post:	El usuario abandonará la sala y el sistema informará a los demás 
 			usuarios.
 
-# !DELETEROOM {<id>}			
+### !KICK <user>
+	Pre:	El usuario debe ser creador de la sala.
+	Post:	El usuario <user> será expulsado de la sala y el sistema informará 
+                        a los demás usuarios.
+
+### !DELETEROOM {<id>}			
 	Pre:	El usuario debe estar en una sala.
 	Post:	Se eliminará la sala <id> siempre y cuando haya sido creada por el 
 			usuario, y se expulsará a los usuarios que se encuentren en ella en
@@ -44,41 +49,41 @@ al mismo.
 			la sala en la que se encuentre en ese momento, con los mismos
 			efectos prácticos que el caso previo.
 			
-# !AVAILABLEROOMS
+### !AVAILABLEROOMS
 	Pre:	-
 	Post:	Listará las salas públicas disponibles.
 	
-# !SEND <user> <msg>
+### !SEND <user> <msg>
 	Pre:	El usuario NO debe estar en una sala.
 	Post:	Creará una sala privada con <user> y le enviará el mensaje <msg>.
 	
-# !CHATW <user>
+### !CHATW <user>
 	Pre:	El usuario NO debe estar en una sala.
 	Post:	Creará una sala privada con <user>.
 	
-# !SENDR <msg>
+### !SENDR <msg>
 	Pre:	El usuario debe estar en una sala.
 	Post:	Se enciará el mensaje <msg> a la sala actual.
 	
-# !CLEAR
+### !CLEAR
 	Pre:	-
 	Post:	Limpiará el cuadro de mensajes del usuario.
 	
-# !CHANGENAME <name>
+### !CHANGENAME <name>
 	Pre:	-
 	Post:	Cambiará el nombre del usuario a <name> siempre y cuando esté
 			disponible. Si no, se le asignará un nombre predefinido hasta que 
 			decida cambiarlo por uno disponible.
 			
-# !SUPERUSER <password>
+### !SUPERUSER <password>
 	Pre:	-
 	Post:	El usuario adquirirá los privilegios de administrador si la 
 			contraseña <password> es la definida. 
 			
-# !BROADCAST <msg>
+### !BROADCAST <msg>
 	Pre:	El usuario debe ser administrador.
 	Post:	Enviará el mensaje <msg> a todos los usuarios del sistema.
 	
-# !UPDATEUSERS
+### !UPDATEUSERS
 	Pre:	-
 	Post:	Actualizará la lista de usuarios conectados.
