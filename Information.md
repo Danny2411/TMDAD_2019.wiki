@@ -22,32 +22,24 @@ al mismo.
 	
 ### !CREATEROOM <name>
 	Pre: 	El usuario NO debe estar en una sala.
-	Post: 	Creará una sala pública con el nombre <name>, y le asignará un 
-			identificador único que será el que emplearán otros usuarios para 
-			unirse.
+	Post: 	Creará una sala pública con el nombre <name>, y le asignará un identificador único que será el que emplearán otros usuarios para unirse.
 	
 ### !JOINROOM <id>
 	Pre: 	La sala <id> debe existir.
-			El usuario no debe estar en una sala.
+		El usuario no debe estar en una sala.
 	Post: 	Unirá al usuario a la sala <id> e informará a los demás miembros
 	
 ### !LEAVEROOM
 	Pre:	El usuario debe estar en una sala.
-	Post:	El usuario abandonará la sala y el sistema informará a los demás 
-			usuarios.
+	Post:	El usuario abandonará la sala y el sistema informará a los demás usuarios.
 
 ### !KICK <user>
 	Pre:	El usuario debe ser creador de la sala.
-	Post:	El usuario <user> será expulsado de la sala y el sistema informará 
-                        a los demás usuarios.
+	Post:	El usuario <user> será expulsado de la sala y el sistema informará a los demás usuarios.
 
 ### !DELETEROOM {<id>}			
 	Pre:	El usuario debe estar en una sala.
-	Post:	Se eliminará la sala <id> siempre y cuando haya sido creada por el 
-			usuario, y se expulsará a los usuarios que se encuentren en ella en
-			ese momento. Si el usuario no indica un <id> de sala, se eliminará 
-			la sala en la que se encuentre en ese momento, con los mismos
-			efectos prácticos que el caso previo.
+	Post:	Se eliminará la sala <id> siempre y cuando haya sido creada por el usuario, y se expulsará a los usuarios que se encuentren en ella enese momento. Si el usuario no indica un <id> de sala, se eliminará la sala en la que se encuentre en ese momento, con los mismosefectos prácticos que el caso previo.
 			
 ### !AVAILABLEROOMS
 	Pre:	-
@@ -71,14 +63,11 @@ al mismo.
 	
 ### !CHANGENAME <name>
 	Pre:	-
-	Post:	Cambiará el nombre del usuario a <name> siempre y cuando esté
-			disponible. Si no, se le asignará un nombre predefinido hasta que 
-			decida cambiarlo por uno disponible.
+	Post:	Cambiará el nombre del usuario a <name> siempre y cuando estédisponible. Si no, se le asignará un nombre predefinido hasta que decida cambiarlo por uno disponible.
 			
 ### !SUPERUSER <password>
 	Pre:	-
-	Post:	El usuario adquirirá los privilegios de administrador si la 
-			contraseña <password> es la definida. 
+	Post:	El usuario adquirirá los privilegios de administrador si la contraseña <password> es la definida. 
 			
 ### !BROADCAST <msg>
 	Pre:	El usuario debe ser administrador.
