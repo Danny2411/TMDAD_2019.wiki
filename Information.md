@@ -16,7 +16,7 @@ Se considera un mensaje válido según el protocolo cualquiera que se ajuste a
 alguna de las siguientes especificaciones, y su efecto será el correspondiente 
 al mismo.
 
-# !HELP
+### !HELP
 	Pre:	-
 	Post:	Listará los comandos disponibles.
 	
