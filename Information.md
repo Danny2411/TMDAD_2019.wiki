@@ -37,7 +37,7 @@ al mismo.
 	Pre:	El usuario debe ser creador de la sala.
 	Post:	El usuario <user> será expulsado de la sala y el sistema informará a los demás usuarios.
 
-### !DELETEROOM {<id>}			
+### !DELETEROOM <id>			
 	Pre:	El usuario debe estar en una sala.
 	Post:	Se eliminará la sala <id> siempre y cuando haya sido creada por el usuario, y se expulsará a los usuarios que se encuentren en ella enese momento. Si el usuario no indica un <id> de sala, se eliminará la sala en la que se encuentre en ese momento, con los mismosefectos prácticos que el caso previo.
 			
