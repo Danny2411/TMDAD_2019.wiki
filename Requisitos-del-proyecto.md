@@ -23,7 +23,14 @@ El servidor garantiza que las cadenas no superen los 500 caracteres (si alguna l
 
 Para garantizar los mensajes punto a punto, se ha hecho uso del concepto _salas privadas_. Son un tipo de salas que no son visibles a los usuarios conectados, puesto que sólo permiten comunicar a dos puntos: el creador de la conversación privada, y el invitado.
 
-Para su funcionalidad, el sistema implementa dos 
+En el requisito se indica que basta con saber el nombre del usuario. Por ello, el identificador con el que una persona puede unirse al sistema es único, y si algún usuario intenta tomar un nombre ya utilizado, el sistema le adjudicará un nombre por defecto distinto que no esté en uso.
+
+Para su funcionalidad, el sistema implementa dos tipos de mensajes:
+
+- !SEND <user> <msg> enviará un mensaje privado al usuario, creando una sala privada con él si esta no existiese ya.
+- !CHATW <user> creará la sala privada (o unirá al usuario a ella si ya existiese) para la comunicación entre usuarios.
+
+Estas salas no son visibles en el listado de las salas.
 
 ## Si un usuario no está online cuando se le envía un mensaje, se le notifica automáticamente cuando se conecte.
 
