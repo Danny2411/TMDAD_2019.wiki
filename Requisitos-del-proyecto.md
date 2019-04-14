@@ -96,6 +96,8 @@ Para asegurar que sólo los miembros de la sala lo descargan, en lugar de compro
 
 Para garantizar la persistencia de los mensajes y conversaciones, se desea tener salas permanentes. Un usuario puede crear salas públicas. Aquel que cree la conversación tiene desde entonces la capacidad de expulsar e invitar a usuarios a ella, e incluso eliminarlas, para borrar todo registro sobre ella. Un usuario podrá unirse a una sala siempre y cuando haya sido invitado, y abandonarla cuando desee; momento en el que dejará de tener acceso a su contenido.
  
+La persistencia se garantiza mediante un sistema de base de datos.
+
 ## El creador de la sala tiene permiso de administración sobre la misma: es el único que puede invitar o desinvitar a usuarios y borrar la sala cuando quiera.
 
 - [x] Cubierto   
@@ -120,19 +122,45 @@ Como se ha comentado previamente también, sólo los usuarios que hayan sido inv
 - [ ] En proceso      
 - [ ] Pendiente 
 
-Cada sala tendrá un nombre (o apodo), pero empleará un identificador único que dependerá del resto de salas, en el sentido de que será un identificador de alguna forma incremental, que garantice que nunca haya dos salas con igual ID.
+Cada sala tendrá un nombre (o apodo), pero empleará un identificador único que dependerá del resto de salas, en el sentido de que será un identificador de alguna forma incremental, que garantice que nunca haya dos salas con igual ID. 
+
+En relación con ello, existen comandos que permiten listar todas las salas públicas. Por tanto, las salas pertenecientes a conversaciones privadas (Punto 1) NO son listadas, y no pueden ser foco de invitaciones para otros usuarios.
 
 ## Todos los mensajes enviados a través de la sala quedan registrados en el sistema hasta que se decida borrar esta sala.
 
+- [x] Cubierto   
+- [ ] En proceso      
+- [ ] Pendiente 
+
+Como se ha comentado, existe un sistema de almacenamiento de datos, que garantiza la persistencia. Esa sala permanecerá en la base de datos hasta que el creador de la sala elimine la misma, o todos los miembros de la sala pública la abandonen. Por tanto, cualquier nuevo miembro o usuario que entre y salga a lo largo del proceso, podrá acceder a su contenido inmutable y correcto.
+
 ## En un chat permanente se pueden intercambiar los mismos tipos de mensajes que de manera puntual (p.ej. Historias 1 y 2).
 
-# (4) Como usuaria Quiero que mis mensajes solo los puedan leer las personas a las que van destinados Para respetar la privacidad de los involucrados. 
+- [x] Cubierto   
+- [ ] En proceso      
+- [ ] Pendiente 
 
-Este punto no se va a desarrollar en este proyecto.
+Básicamente, la naturaleza de la solución permite que los mensajes intercambiados en las salas respondan a los requisitos de los puntos 1 y 2.
+
+# (4) _Como_ usuaria _quiero_ que mis mensajes solo los puedan leer las personas a las que van destinados _para_ respetar la privacidad de los involucrados. 
+
+_Este punto no se va a desarrollar en este proyecto_.
 
 # (5) _Como_ superusuario _quiero_ poder enviar mensajes a todos los usuarios suscritos _para_ anuncios de interés y publicidad de nuevas características del sistema.
 
+Para garantizar el funcionamiento de este requisito, se ha creado el concepto _superusuario_ o _administrador_. Un usuario tomará ese papel si introduce las credenciales pertinentes, y a partir de entonces, tendrá acceso a acciones más avanzadas.
+
 ## Solo mensajes de texto.
+
+- [x] Cubierto   
+- [ ] En proceso      
+- [ ] Pendiente 
+
+Cuando un usuario ha tomado el papel de administrador, tiene acceso a un nuevo comando:
+
+!BROADCAST \<msg\>
+
+Que permitirá enviar un mensaje a TODOS los usuarios conectados en el sistema, y que serán legibles independientemente de la sala o situación en la que se encuentre cada usuario, garantizando que el superusuario tendrá siempre derechos superiores al resto de usuarios.
 
 # (6) Como superusuaria Quiero poder censurar algunos mensajes Para cumplir con los requisitos legales exigidos en regímenes represivos con las libertades civiles pero con mercados económicamente rentables. _Esta historia y la (4, cifrado) pueden ser mutuamente incompatibles_.
 
