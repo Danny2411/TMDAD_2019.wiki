@@ -6,6 +6,8 @@ De igual manera, se incluye cualquier comentario que se crea relevante para ello
 
 ## Cada mensaje es texto plano y puede tener hasta 500 caracteres.
 
+[x] Cubierto      [ ] En proceso      [ ] Pendiente 
+
 Para implementar esta sección, se ha hecho uso de un sistema simple de intercambio de mensajes por WebSocket. Los mensajes principales aceptados son cadenas de caracteres que se envían desde el WebSocket hasta el servidor, en formato de cadena.  
 
 El servidor garantiza que las cadenas no superen los 500 caracteres (si alguna los supera, se corta automáticamente). Análogamente, la base de datos que almacena los mensajes únicamente permite cadenas de tipo VARCHAR de longitud 500.
