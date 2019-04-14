@@ -48,17 +48,18 @@ Para ello, cada vez que se da alguno de estos casos, se comprueba si cualquier o
 
 ### Ejemplos con ambos usuarios conectados
 
-![Priv_1](https://github.com/Danny2411/TMDAD_2019/tree/master/images/priv_1.PNG)
+![Priv_1](https://github.com/Danny2411/TMDAD_2019/blob/master/images/priv_1.PNG)
 
 ![Priv_2](https://github.com/Danny2411/TMDAD_2019/blob/master/images/priv_2.PNG)
 
-![Priv_3](https://github.com/Danny2411/TMDAD_2019/tree/master/images/priv_3.PNG)
+![Priv_3](https://github.com/Danny2411/TMDAD_2019/blob/master/images/priv_3.PNG)
 
 ### Ejemplos con un usuario desconectado
 
-![Priv_5_Desc](https://github.com/Danny2411/TMDAD_2019/tree/master/images/priv_5_desc.PNG)
+![Priv_5_Desc](https://github.com/Danny2411/TMDAD_2019/blob/master/images/priv_5_desc.PNG)
 
-![Priv_6_Desc](https://github.com/Danny2411/TMDAD_2019/tree/master/images/priv_6_desc.PNG)
+![Priv_6_Desc](https://github.com/Danny2411/TMDAD_2019/blob/master/images/priv_6_desc.PNG)
+
 
 ## Poder intercambiar mensajes simultáneamente con al menos 5 usuarios (tanto si están como si no están conectados al mismo tiempo).
 
