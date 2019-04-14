@@ -50,7 +50,7 @@ Para ello, cada vez que se da alguno de estos casos, se comprueba si cualquier o
 
 ![Priv_1](https://github.com/Danny2411/TMDAD_2019/tree/master/images/priv_1.PNG)
 
-![Priv_2](https://github.com/Danny2411/TMDAD_2019/tree/master/images/priv_2.PNG)
+![Priv_2](https://github.com/Danny2411/TMDAD_2019/blob/master/images/priv_2.PNG)
 
 ![Priv_3](https://github.com/Danny2411/TMDAD_2019/tree/master/images/priv_3.PNG)
 
