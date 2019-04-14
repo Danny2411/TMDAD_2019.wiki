@@ -50,16 +50,25 @@ Para ello, cada vez que se da alguno de estos casos, se comprueba si cualquier o
 
 ![Priv_1](https://github.com/Danny2411/TMDAD_2019/blob/master/images/priv_1.PNG)
 
+Se envía un mensaje privado.
+
 ![Priv_2](https://github.com/Danny2411/TMDAD_2019/blob/master/images/priv_2.PNG)
 
+Se crea la sala privada con mensajes.
+
 ![Priv_3](https://github.com/Danny2411/TMDAD_2019/blob/master/images/priv_3.PNG)
+
+El usuario receptor abandona la sala en la que estaba y recibe notificación.
 
 ### Ejemplos con un usuario desconectado
 
 ![Priv_5_Desc](https://github.com/Danny2411/TMDAD_2019/blob/master/images/priv_5_desc.PNG)
 
+El usuario manda mensajes a un usuario que no está conectado.
+
 ![Priv_6_Desc](https://github.com/Danny2411/TMDAD_2019/blob/master/images/priv_6_desc.PNG)
 
+El otro usuario, al conectarse, recibe la notificación.
 
 ## Poder intercambiar mensajes simultáneamente con al menos 5 usuarios (tanto si están como si no están conectados al mismo tiempo).
 
