@@ -1,0 +1,3 @@
+De cara a tener un control estricto sobre qué requisitos se están cubriendo, se incluye a continuación una página que engloba qué historias de usuario se espera que cumpla el sistema, un acercamiento a la implementación y pruebas realizadas para garantizarlas, y cualquier elemento que lo pruebe, si así se considera necesario.
+
+De igual manera, se incluye cualquier comentario que se crea relevante para ello.
