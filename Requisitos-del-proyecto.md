@@ -93,12 +93,34 @@ Para ello, cuando un usuario envía un fichero, también se envía un mensaje te
 Para asegurar que sólo los miembros de la sala lo descargan, en lugar de comprobar políticas de acceso a cada fichero, se comprueba qué usuarios están en la sala en la que se envió el mensaje. Esto implica que, cuando un usuario abandone una sala, dejará de tener acceso a los mensajes y a los ficheros que se enviaron en ella.
 
 # (3) _Como_ usuario _quiero_ poder crear salas de chat permanentes _para_ tener un registro de las conversaciones pasadas.
+
+Para garantizar la persistencia de los mensajes y conversaciones, se desea tener salas permanentes. Un usuario puede crear salas públicas. Aquel que cree la conversación tiene desde entonces la capacidad de expulsar e invitar a usuarios a ella, e incluso eliminarlas, para borrar todo registro sobre ella. Un usuario podrá unirse a una sala siempre y cuando haya sido invitado, y abandonarla cuando desee; momento en el que dejará de tener acceso a su contenido.
  
 ## El creador de la sala tiene permiso de administración sobre la misma: es el único que puede invitar o desinvitar a usuarios y borrar la sala cuando quiera.
 
+- [x] Cubierto   
+- [ ] En proceso      
+- [ ] Pendiente 
+
+El sistema ofrece diversos comandos de gestión de salas, tal y como se muestra en el [Protocolo de mensajes](https://github.com/Danny2411/TMDAD_2019/wiki/Message-Protocol).
+
+Cada sala guarda en su información, el identificador del usuario que la creó, y que, por tanto, tiene los derechos y poderes de manipulación de usuarios sobre ella. Como se ha comentado, el creador es el único que puede invitar, expulsar o eliminar usuarios de una sala. 
+
 ## Solo los usuarios invitados por el creador de la sala pueden acceder.
 
+- [x] Cubierto   
+- [ ] En proceso      
+- [ ] Pendiente 
+
+Como se ha comentado previamente también, sólo los usuarios que hayan sido invitados por el creador podrán unirse a la sala. Si no, el comando de unión fallará.
+
 ## Salas identificadas y accesibles con una URL única.
+
+- [x] Cubierto   
+- [ ] En proceso      
+- [ ] Pendiente 
+
+Cada sala tendrá un nombre (o apodo), pero empleará un identificador único que dependerá del resto de salas, en el sentido de que será un identificador de alguna forma incremental, que garantice que nunca haya dos salas con igual ID.
 
 ## Todos los mensajes enviados a través de la sala quedan registrados en el sistema hasta que se decida borrar esta sala.
 
@@ -112,8 +134,7 @@ Este punto no se va a desarrollar en este proyecto.
 
 ## Solo mensajes de texto.
 
-# (6) Como superusuaria Quiero poder censurar algunos mensajes Para cumplir con los requisitos legales exigidos en regímenes represivos con las libertades civiles pero con mercados económicamente rentables. 
- _Esta historia y la (4, cifrado) pueden ser mutuamente incompatibles_.
+# (6) Como superusuaria Quiero poder censurar algunos mensajes Para cumplir con los requisitos legales exigidos en regímenes represivos con las libertades civiles pero con mercados económicamente rentables. _Esta historia y la (4, cifrado) pueden ser mutuamente incompatibles_.
 
 ## Poder establecer que ciertas palabras o frases no pueden usarse y hacer que cualquier mensaje que las contenga llegue pero con estas palabras o frases censuradas.
 
