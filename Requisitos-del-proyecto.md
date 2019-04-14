@@ -208,8 +208,6 @@ Conversación normal.
 
 Almacén de la conversación en la base de datos.
 
-https://github.com/Danny2411/TMDAD_2019/blob/master/images/almacen_2.PNG
-
 ## En un chat permanente se pueden intercambiar los mismos tipos de mensajes que de manera puntual (p.ej. Historias 1 y 2).
 
 - [x] Cubierto   
@@ -238,6 +236,22 @@ Cuando un usuario ha tomado el papel de administrador, tiene acceso a un nuevo c
 
 Que permitirá enviar un mensaje a TODOS los usuarios conectados en el sistema, y que serán legibles independientemente de la sala o situación en la que se encuentre cada usuario, garantizando que el superusuario tendrá siempre derechos superiores al resto de usuarios.
 
+![Root_1](https://github.com/Danny2411/TMDAD_2019/blob/master/images/root_1.PNG)
+
+Usuario transformándose en superusuario.
+
+![Root_2](https://github.com/Danny2411/TMDAD_2019/blob/master/images/root_2.PNG)
+
+Notificación de acceso a privilegios concedido.
+
+![Root_3](https://github.com/Danny2411/TMDAD_2019/blob/master/images/root_3.PNG)
+
+Uso del comando de mensaje en difusión.
+
+![Root_4](https://github.com/Danny2411/TMDAD_2019/blob/master/images/root_4.PNG)
+
+Mensaje de difusión recibido por otros usuarios.
+
 # (6) _Como_ superusuaria _quiero_ poder censurar algunos mensajes _para_ cumplir con los requisitos legales exigidos en regímenes represivos con las libertades civiles pero con mercados económicamente rentables. _Esta historia y la (4, cifrado) pueden ser mutuamente incompatibles_.
 
 Existe un sistema de censura almacenado en bases de datos, que es accedido siempre cuando un usuario envía un mensaje y cuando un mensaje ha de llegar a otros usuarios.
@@ -250,6 +264,18 @@ Existe un sistema de censura almacenado en bases de datos, que es accedido siemp
 
 Existe un registro en la base de datos con las palabras censuradas. Cuando el mensaje de un usuario incluye alguno de estos términos, el mensaje se sustituye por una copia pero con las palabras censuradas, para que los usuarios no vean las palabras que en ese momento se prohibieron.
 
+![Censura_1](https://github.com/Danny2411/TMDAD_2019/blob/master/images/censura_1.PNG)
+
+Almacén de censura en base de datos.
+
+![Censura_2](https://github.com/Danny2411/TMDAD_2019/blob/master/images/censura_2.PNG)
+
+Intento de envío de mensaje con palabras prohibidas.
+
+![Censura_3](https://github.com/Danny2411/TMDAD_2019/blob/master/images/censura_3.PNG)
+
+Mensaje censurado en ambos extremos.
+
 ## Que cada infracción quede registrada para, eventualmente, poder expulsar a los infractores que repitan mucho.
 
 - [x] Cubierto   
@@ -257,6 +283,10 @@ Existe un registro en la base de datos con las palabras censuradas. Cuando el me
 - [ ] Pendiente 
 
 A la par que censurar los mensajes, se guardará aparte del mensaje original, su emisor, la sala en la que se comunicó, y las palabras que fueron censuradas, para tener de esta manera una forma de controlar a los usuarios que mayor número de infracciones cometan. 
+
+![Censura_4](https://github.com/Danny2411/TMDAD_2019/blob/master/images/censura_4.PNG)
+
+Registro de la censura realizada.
 
 ## Estas palabras y frases deben poder modificarse en cualquier momento. Por ejemplo es posible que a mitad de una conversación una palabra que estaba permitida deje de estarlo y los mensajes sucesivos que la contengan deben llegar censurados.
 
