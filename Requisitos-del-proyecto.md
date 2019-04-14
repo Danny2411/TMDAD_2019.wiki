@@ -6,7 +6,9 @@ De igual manera, se incluye cualquier comentario que se crea relevante para ello
 
 ## Cada mensaje es texto plano y puede tener hasta 500 caracteres.
 
-- [x] Cubierto      
+<span style="color:green">
+- [x] Cubierto 
+</span>     
 - [ ] En proceso      
 - [ ] Pendiente 
 
