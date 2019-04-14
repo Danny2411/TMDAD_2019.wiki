@@ -14,8 +14,6 @@ Para implementar esta sección, se ha hecho uso de un sistema simple de intercam
 
 El servidor garantiza que las cadenas no superen los 500 caracteres (si alguna los supera, se corta automáticamente). Análogamente, la base de datos que almacena los mensajes únicamente permite cadenas de tipo VARCHAR de longitud 500.
 
-
-
 ## Mensajes “punto a punto” simplemente sabiendo el nombre de los usuarios a los que van dirigidos.
 
 - [x] Cubierto   
@@ -33,6 +31,8 @@ Para su funcionalidad, el sistema implementa dos tipos de mensajes:
 
 Estas salas no son visibles en el listado de las salas.
 
+![](https://github.com/Danny2411/TMDAD_2019/tree/master/images/priv_4.PNG)
+
 ## Si un usuario no está online cuando se le envía un mensaje, se le notifica automáticamente cuando se conecte.
 
 - [x] Cubierto   
@@ -45,6 +45,20 @@ Existen varios puntos claves en la comprobación de mensajes pendientes.
 - Un usuario deja una sala y tiene conversaciones pendientes.
 
 Para ello, cada vez que se da alguno de estos casos, se comprueba si cualquier otro usuario le ha enviado mensajes, y se le notifica al usuario en qué salas tiene disponibles los mensajes.
+
+### Ejemplos con ambos usuarios conectados
+
+![](https://github.com/Danny2411/TMDAD_2019/tree/master/images/priv_1.PNG)
+
+![](https://github.com/Danny2411/TMDAD_2019/tree/master/images/priv_2.PNG)
+
+![](https://github.com/Danny2411/TMDAD_2019/tree/master/images/priv_3.PNG)
+
+### Ejemplos con un usuario desconectado
+
+![](https://github.com/Danny2411/TMDAD_2019/tree/master/images/priv_5_desc.PNG)
+
+![](https://github.com/Danny2411/TMDAD_2019/tree/master/images/priv_6_desc.PNG)
 
 ## Poder intercambiar mensajes simultáneamente con al menos 5 usuarios (tanto si están como si no están conectados al mismo tiempo).
 
