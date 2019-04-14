@@ -150,6 +150,18 @@ El sistema ofrece diversos comandos de gestión de salas, tal y como se muestra 
 
 Cada sala guarda en su información, el identificador del usuario que la creó, y que, por tanto, tiene los derechos y poderes de manipulación de usuarios sobre ella. Como se ha comentado, el creador es el único que puede invitar, expulsar o eliminar usuarios de una sala. 
 
+![Rooms_1](https://github.com/Danny2411/TMDAD_2019/blob/master/images/rooms_1.PNG)
+
+Creación de una sala de datos.
+
+![Rooms_4](https://github.com/Danny2411/TMDAD_2019/blob/master/images/rooms_4.PNG)
+
+Conversación en una sala.
+
+![Rooms_5](https://github.com/Danny2411/TMDAD_2019/blob/master/images/rooms_5.PNG)
+
+Eliminación de una sala.
+
 ## Solo los usuarios invitados por el creador de la sala pueden acceder.
 
 - [x] Cubierto   
@@ -157,6 +169,18 @@ Cada sala guarda en su información, el identificador del usuario que la creó, 
 - [ ] Pendiente 
 
 Como se ha comentado previamente también, sólo los usuarios que hayan sido invitados por el creador podrán unirse a la sala. Si no, el comando de unión fallará.
+
+![Rooms_2](https://github.com/Danny2411/TMDAD_2019/blob/master/images/rooms_2.PNG)
+
+Invitación a una sala de datos.
+
+![Rooms_3](https://github.com/Danny2411/TMDAD_2019/blob/master/images/rooms_3.PNG)
+
+Unión a una sala tras invitación.
+
+![Rooms_6](https://github.com/Danny2411/TMDAD_2019/blob/master/images/rooms_6.PNG)
+
+Expulsión de una sala.
 
 ## Salas identificadas y accesibles con una URL única.
 
@@ -175,6 +199,16 @@ En relación con ello, existen comandos que permiten listar todas las salas púb
 - [ ] Pendiente 
 
 Como se ha comentado, existe un sistema de almacenamiento de datos, que garantiza la persistencia. Esa sala permanecerá en la base de datos hasta que el creador de la sala elimine la misma, o todos los miembros de la sala pública la abandonen. Por tanto, cualquier nuevo miembro o usuario que entre y salga a lo largo del proceso, podrá acceder a su contenido inmutable y correcto.
+
+![Almacen_1](https://github.com/Danny2411/TMDAD_2019/blob/master/images/almacen_1.PNG)
+
+Conversación normal.
+
+![Almacen_2](https://github.com/Danny2411/TMDAD_2019/blob/master/images/almacen_2.PNG)
+
+Almacén de la conversación en la base de datos.
+
+https://github.com/Danny2411/TMDAD_2019/blob/master/images/almacen_2.PNG
 
 ## En un chat permanente se pueden intercambiar los mismos tipos de mensajes que de manera puntual (p.ej. Historias 1 y 2).
 
