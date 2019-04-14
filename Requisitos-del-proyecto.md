@@ -162,13 +162,33 @@ Cuando un usuario ha tomado el papel de administrador, tiene acceso a un nuevo c
 
 Que permitirá enviar un mensaje a TODOS los usuarios conectados en el sistema, y que serán legibles independientemente de la sala o situación en la que se encuentre cada usuario, garantizando que el superusuario tendrá siempre derechos superiores al resto de usuarios.
 
-# (6) Como superusuaria Quiero poder censurar algunos mensajes Para cumplir con los requisitos legales exigidos en regímenes represivos con las libertades civiles pero con mercados económicamente rentables. _Esta historia y la (4, cifrado) pueden ser mutuamente incompatibles_.
+# (6) _Como_ superusuaria _quiero_ poder censurar algunos mensajes _para_ cumplir con los requisitos legales exigidos en regímenes represivos con las libertades civiles pero con mercados económicamente rentables. _Esta historia y la (4, cifrado) pueden ser mutuamente incompatibles_.
+
+Existe un sistema de censura almacenado en bases de datos, que es accedido siempre cuando un usuario envía un mensaje y cuando un mensaje ha de llegar a otros usuarios.
 
 ## Poder establecer que ciertas palabras o frases no pueden usarse y hacer que cualquier mensaje que las contenga llegue pero con estas palabras o frases censuradas.
 
+- [x] Cubierto   
+- [ ] En proceso      
+- [ ] Pendiente 
+
+Existe un registro en la base de datos con las palabras censuradas. Cuando el mensaje de un usuario incluye alguno de estos términos, el mensaje se sustituye por una copia pero con las palabras censuradas, para que los usuarios no vean las palabras que en ese momento se prohibieron.
+
 ## Que cada infracción quede registrada para, eventualmente, poder expulsar a los infractores que repitan mucho.
 
+- [x] Cubierto   
+- [ ] En proceso      
+- [ ] Pendiente 
+
+A la par que censurar los mensajes, se guardará aparte del mensaje original, su emisor, la sala en la que se comunicó, y las palabras que fueron censuradas, para tener de esta manera una forma de controlar a los usuarios que mayor número de infracciones cometan. 
+
 ## Estas palabras y frases deben poder modificarse en cualquier momento. Por ejemplo es posible que a mitad de una conversación una palabra que estaba permitida deje de estarlo y los mensajes sucesivos que la contengan deben llegar censurados.
+
+- [x] Cubierto   
+- [ ] En proceso      
+- [ ] Pendiente 
+
+La propia naturaleza del sistema, en base de datos, permite que se pueda modificar la censura en cualquier momento, influyendo a CUALQUIER mensaje posterior sin necesidad de reiniciar el sistema o modificar ningún elemento del cliente ni del servidor.
 
 # (7) Como superusuario Quiero saber en tiempo real de qué hablan los usuarios Para poder calcular trending topics etc. y vender esa información al mejor postor. _Esta historia y la (4, cifrado) pueden ser mutuamente incompatibles_.
 
