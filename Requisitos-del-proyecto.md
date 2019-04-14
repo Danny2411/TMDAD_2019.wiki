@@ -105,6 +105,23 @@ Los ficheros han sido tratados con un sistema de almacenamiento MinIO.
 - [x] En proceso      
 - [ ] Pendiente 
 
+![Files_1](https://github.com/Danny2411/TMDAD_2019/blob/master/images/files_1.PNG)
+
+Selección de fichero en el chat
+
+![Files_2](https://github.com/Danny2411/TMDAD_2019/blob/master/images/files_2.PNG)
+
+Fichero preparado para el envío
+
+![Files_3](https://github.com/Danny2411/TMDAD_2019/blob/master/images/files_3.PNG)
+
+Mensaje de aviso de fichero subido.
+
+![Files_4](https://github.com/Danny2411/TMDAD_2019/blob/master/images/files_4.PNG)
+
+Usuario descargando fichero tras haberlo solicitado con el comando !GETFILE
+
+
 ## Por lo demás, y para todo lo que tenga sentido, los mensajes de tipo fichero enviado tienen los mismos criterios de aceptación que los mensajes básicos de texto (historia 1).
 
 - [x] Cubierto   
