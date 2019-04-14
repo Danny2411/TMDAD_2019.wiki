@@ -27,16 +27,37 @@ En el requisito se indica que basta con saber el nombre del usuario. Por ello, e
 
 Para su funcionalidad, el sistema implementa dos tipos de mensajes:
 
-- !SEND <user> <msg> enviará un mensaje privado al usuario, creando una sala privada con él si esta no existiese ya.
-- !CHATW <user> creará la sala privada (o unirá al usuario a ella si ya existiese) para la comunicación entre usuarios.
+- !SEND \<user\> \<msg\> enviará un mensaje privado al usuario, creando una sala privada con él si esta no existiese ya.
+- !CHATW \<user\> creará la sala privada (o unirá al usuario a ella si ya existiese) para la comunicación entre usuarios.
 
 Estas salas no son visibles en el listado de las salas.
 
 ## Si un usuario no está online cuando se le envía un mensaje, se le notifica automáticamente cuando se conecte.
 
+- [x] Cubierto   
+- [ ] En proceso      
+- [ ] Pendiente 
+
+Existen varios puntos claves en la comprobación de mensajes pendientes.
+
+- Un usuario se conecta al chat y tiene conversaciones pendientes.
+- Un usuario deja una sala y tiene conversaciones pendientes.
+
+Para ello, cada vez que se da alguno de estos casos, se comprueba si cualquier otro usuario le ha enviado mensajes, y se le notifica al usuario en qué salas tiene disponibles los mensajes.
+
 ## Poder intercambiar mensajes simultáneamente con al menos 5 usuarios (tanto si están como si no están conectados al mismo tiempo).
 
+- [ ] Cubierto   
+- [ ] En proceso      
+- [x] Pendiente 
+
 ## Los mensajes llegan a todos los participantes en “push” (p.ej. sin tener que refrescar la aplicación).
+
+- [x] Cubierto   
+- [ ] En proceso      
+- [ ] Pendiente 
+
+La naturaleza de los WebSockets permiten tener una sesión abierta permanentemente por cada usuario. Cuando el servidor u otro usuario envía un mensaje, éste se comunica a través de la sesión al cliente o clintes interesados. Para asegurar la actualización en “push”, la interfaz de los clientes está desarrollada en JavaScript, de forma que las diferentes secciones se actualicen sin necesidad de refrescar la aplicación.
 
 ## Ningún mensaje tarda más de 60 s en llegar a todos los destinatarios (siempre que estén online en el momento en que el mensaje se envió).
 
