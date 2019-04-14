@@ -190,14 +190,10 @@ A la par que censurar los mensajes, se guardará aparte del mensaje original, su
 
 La propia naturaleza del sistema, en base de datos, permite que se pueda modificar la censura en cualquier momento, influyendo a CUALQUIER mensaje posterior sin necesidad de reiniciar el sistema o modificar ningún elemento del cliente ni del servidor.
 
-# (7) Como superusuario Quiero saber en tiempo real de qué hablan los usuarios Para poder calcular trending topics etc. y vender esa información al mejor postor. _Esta historia y la (4, cifrado) pueden ser mutuamente incompatibles_.
+# (7) _Como_ superusuario _quiero_ saber en tiempo real de qué hablan los usuarios _para_ poder calcular trending topics etc. y vender esa información al mejor postor. _Esta historia y la (4, cifrado) pueden ser mutuamente incompatibles_.
 
-## Todos los mensajes que se emiten en el sistema se analizan en tiempo real y se genera una lista de temas o palabras que son tendencia.
+_Este punto no se va a desarrollar en este proyecto_.
 
-## Que los temas que son trending topic se actualicen en tiempo real en las aplicaciones clientes.
+# (8) _Como_ superusuario _quiero_ monitorizar la carga del sistema en tiempo real _para_ poder saber si hay algún problema lo antes posible y predecir posibles problemas inmediatos.
 
-# (8) Como superusuario Quiero monitorizar la carga del sistema en tiempo real Para poder saber si hay algún problema lo antes posible y predecir posibles problemas inmediatos.
-
-## Que se generen en tiempo real ciertos indicadores de monitorización del sistema: número de chats activos, de usuarios activos, de mensajes intercambiados por minuto, de bytes intercambiados por minuto.
-
-## Que esto se pueda visualizar en tiempo real en un dashboard de administración.
+_Este punto no se va a desarrollar en este proyecto_.
