@@ -1,3 +1,60 @@
 De cara a tener un control estricto sobre qué requisitos se están cubriendo, se incluye a continuación una página que engloba qué historias de usuario se espera que cumpla el sistema, un acercamiento a la implementación y pruebas realizadas para garantizarlas, y cualquier elemento que lo pruebe, si así se considera necesario.
 
 De igual manera, se incluye cualquier comentario que se crea relevante para ello.
+
+# (1) _COMO_ usuario _QUIERO_ poder enviar mensajes a otros usuarios _PARA_ tener conversaciones puntuales.
+
+## Cada mensaje es texto plano y puede tener hasta 500 caracteres.
+
+Para implementar esta sección, se ha hecho uso de un sistema simple de intercambio de mensajes por WebSocket. Los mensajes principales aceptados son cadenas de caracteres que se envían desde el WebSocket hasta el servidor, en formato de cadena.  
+
+El servidor garantiza que las cadenas no superen los 500 caracteres (si alguna los supera, se corta automáticamente). Análogamente, la base de datos que almacena los mensajes únicamente permite cadenas de tipo VARCHAR de longitud 500.
+
+## Mensajes “punto a punto” simplemente sabiendo el nombre de los usuarios a los que van dirigidos.
+
+## Si un usuario no está online cuando se le envía un mensaje, se le notifica automáticamente cuando se conecte.
+
+## Poder intercambiar mensajes simultáneamente con al menos 5 usuarios (tanto si están como si no están conectados al mismo tiempo).
+
+## Los mensajes llegan a todos los participantes en “push” (p.ej. sin tener que refrescar la aplicación).
+
+## Ningún mensaje tarda más de 60 s en llegar a todos los destinatarios (siempre que estén online en el momento en que el mensaje se envió).
+
+(2) Como usuaria Quiero poder compartir ficheros de mi equipo con otros usuarios Para complementar las conversaciones con información adicional
+Los ficheros intercambiados pueden ser de cualquier tipo y pesar hasta 1 MB.
+Por lo demás, y para todo lo que tenga sentido, los mensajes de tipo fichero enviado tienen los mismos criterios de aceptación que los mensajes básicos de texto (historia 1).
+
+(3) Como usuario Quiero poder crear salas de chat permanentes Para tener un registro de las
+conversaciones pasadas. 
+El creador de la sala tiene permiso de administración sobre la misma: es el único que puede invitar o desinvitar a usuarios y borrar la sala cuando quiera.
+Solo los usuarios invitados por el creador de la sala pueden acceder.
+Salas identificadas y accesibles con una URL única.
+Todos los mensajes enviados a través de la sala quedan registrados en el sistema hasta que se decida borrar esta sala.
+En un chat permanente se pueden intercambiar los mismos tipos de mensajes que de manera puntual (p.ej. Historias 1 y 2).
+
+(4) Como usuaria Quiero que mis mensajes solo los puedan leer las personas a las que van destinados Para respetar la privacidad de los involucrados. 
+Los mensajes viajan por la red cifrados, de extremo a extremo.
+Los ficheros intercambiados viajan por la red cifrados, de extremo a extremo.
+En ningún momento el proveedor del servicio podrá leer los mensajes puesto que se almacenarán y/o enviarán cifrados.
+
+(5) Como superusuario Quiero poder enviar mensajes a todos los usuarios suscritos Para
+anuncios de interés y publicidad de nuevas características del sistema.
+Solo mensajes de texto.
+
+(6) Como superusuaria Quiero poder censurar algunos mensajes Para cumplir con los requisitos legales exigidos en regímenes represivos con las libertades civiles pero con mercados económicamente rentables. Esta historia y la (4, cifrado) pueden ser mutuamente incompatibles.
+Poder establecer que ciertas palabras o frases no pueden usarse y hacer que cualquier
+mensaje que las contenga llegue pero con estas palabras o frases censuradas.
+Que cada infracción quede registrada para, eventualmente, poder expulsar a los infractores que repitan mucho.
+Estas palabras y frases deben poder modificarse en cualquier momento. Por ejemplo es posible que a mitad de una conversación una palabra que estaba permitida deje de estarlo y los mensajes sucesivos que la contengan deben llegar censurados.
+
+(7) Como superusuario Quiero saber en tiempo real de qué hablan los usuarios Para poder
+calcular trending topics etc. y vender esa información al mejor postor. Esta historia y la (4, cifrado)
+pueden ser mutuamente incompatibles.
+Todos los mensajes que se emiten en el sistema se analizan en tiempo real y se genera
+una lista de temas o palabras que son tendencia.
+Que los temas que son trending topic se actualicen en tiempo real en las aplicaciones clientes.
+
+(8) Como superusuario Quiero monitorizar la carga del sistema en tiempo real Para poder saber
+si hay algún problema lo antes posible y predecir posibles problemas inmediatos.
+Que se generen en tiempo real ciertos indicadores de monitorización del sistema: número de chats activos, de usuarios activos, de mensajes intercambiados por minuto, de bytes intercambiados por minuto.
+Que esto se pueda visualizar en tiempo real en un dashboard de administración.
