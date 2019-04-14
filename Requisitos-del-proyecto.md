@@ -14,7 +14,16 @@ Para implementar esta sección, se ha hecho uso de un sistema simple de intercam
 
 El servidor garantiza que las cadenas no superen los 500 caracteres (si alguna los supera, se corta automáticamente). Análogamente, la base de datos que almacena los mensajes únicamente permite cadenas de tipo VARCHAR de longitud 500.
 
+
 ## Mensajes “punto a punto” simplemente sabiendo el nombre de los usuarios a los que van dirigidos.
+
+- [x] Cubierto   
+- [ ] En proceso      
+- [ ] Pendiente 
+
+Para garantizar los mensajes punto a punto, se ha hecho uso del concepto _salas privadas_. Son un tipo de salas que no son visibles a los usuarios conectados, puesto que sólo permiten comunicar a dos puntos: el creador de la conversación privada, y el invitado.
+
+Para su funcionalidad, el sistema implementa dos 
 
 ## Si un usuario no está online cuando se le envía un mensaje, se le notifica automáticamente cuando se conecte.
 
