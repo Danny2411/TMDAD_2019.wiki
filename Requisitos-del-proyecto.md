@@ -72,9 +72,41 @@ El otro usuario, al conectarse, recibe la notificación.
 
 ## Poder intercambiar mensajes simultáneamente con al menos 5 usuarios (tanto si están como si no están conectados al mismo tiempo).
 
-- [ ] Cubierto   
+- [x] Cubierto   
 - [ ] En proceso      
-- [x] Pendiente 
+- [ ] Pendiente 
+
+Poder asegurar el comportamiento correcto y esperado es complejo, especialmente si se intenta hacer de forma manual. Por eso mismo, se ha diseñado un pequeño sistema de pruebas automáticas que simulan el comportamiento real del sistema.
+
+Para ello, un número X de usuarios simulan Y acciones posibles, en un orden aleatorio y sin ningún tipo de restricción (es decir, sean correctas o no en el orden que salgan) y se observa que tanto la base de datos como el servicio funcionen correctamente y respondan de la forma esperada.
+
+Cabe destacar que el uso de ficheros NO es comprobado, debido a que implica acciones manuales de los usuarios, pero se puede asegurar que si las acciones básicas se realizan correctamente, los ficheros también responden a ese comportamiento.
+
+Para asegurar el soporte de múltiples conexiones, se lanzarán múltiples clientes a la vez, desde distintas máquinas en la misma red, aunque luego no sea posible de primeras que todos hablen y participen (para eso se ha simulado lo comentado previamente).
+
+![Concurrentes_1](https://github.com/Danny2411/TMDAD_2019/blob/master/images/concurrentes_1.PNG)
+
+_Logs_ del sistema tras simular 1000 acciones de usuarios y mensajes aleatorios.
+
+![Concurrentes_2](https://github.com/Danny2411/TMDAD_2019/blob/master/images/concurrentes_2.PNG)
+
+Aproximación simple al uso del sistema de múltiples usuarios.
+
+![Concurrentes_3_5](https://github.com/Danny2411/TMDAD_2019/blob/master/images/concurrentes_3_5.PNG)
+
+Aproximación del uso de elementos aleatorios.
+
+![Concurrentes_3](https://github.com/Danny2411/TMDAD_2019/blob/master/images/concurrentes_3.PNG)
+
+Mensajes censurados en el lanzamiento aleatorio. Nótese la variedad y saltos que dan las salas (todas creadas en el sistema).
+
+![Concurrentes_4](https://github.com/Danny2411/TMDAD_2019/blob/master/images/concurrentes_4.PNG)
+
+Últimos mensajes disponibles en el sistema.
+
+![Concurrentes_5](https://github.com/Danny2411/TMDAD_2019/blob/master/images/concurrentes_5.PNG)
+
+Últimas salas disponibles en el sistema.
 
 ## Los mensajes llegan a todos los participantes en “push” (p.ej. sin tener que refrescar la aplicación).
 
