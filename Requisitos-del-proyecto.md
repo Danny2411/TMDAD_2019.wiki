@@ -31,7 +31,7 @@ Para su funcionalidad, el sistema implementa dos tipos de mensajes:
 
 Estas salas no son visibles en el listado de las salas.
 
-![](https://github.com/Danny2411/TMDAD_2019/tree/master/images/priv_4.PNG)
+![Priv_4](https://github.com/Danny2411/TMDAD_2019/blob/master/images/priv_4.PNG)
 
 ## Si un usuario no está online cuando se le envía un mensaje, se le notifica automáticamente cuando se conecte.
 
