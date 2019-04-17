@@ -10,7 +10,7 @@
 
 [RabbitMQ y despliegue _cloud_](https://github.com/Danny2411/TMDAD_2019/wiki/RabbitMQ---Cloud)
 
-# Sistema dsitribuido:
+# Sistema distribuido:
 
 [Sistema distribuido](https://github.com/Danny2411/TMDAD_2019/wiki/Sistema-Distribuido)
 
