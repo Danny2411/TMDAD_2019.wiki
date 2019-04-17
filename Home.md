@@ -6,9 +6,9 @@
 
 [Requisitos del sistema](https://github.com/Danny2411/TMDAD_2019/wiki/Requisitos-del-proyecto)
 
-# RabbitMQ y despliegue _cloud_:
+# RabbitMQ - Cloud:
 
-[RabbitMQ y despliegue _cloud_](https://github.com/Danny2411/TMDAD_2019/wiki/RabbitMQ-y-despliegue-en-cloud)
+[RabbitMQ y despliegue _cloud_](https://github.com/Danny2411/TMDAD_2019/wiki/RabbitMQ---Cloud)
 
 # Arquitectura del sistema:
 
