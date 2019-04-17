@@ -13,14 +13,14 @@ Se explica ahora el funcionamiento con un ejemplo sencillo, el cual se ha trabaj
 - Sistema Operativo: Windows 7 Home
 - IP en red privada: 192.168.1.33
 - Sistemas desplegados:
-          * Base de datos MySQL
-          * Cliente 2
+1. Base de datos MySQL
+2. Cliente 2
 ### Máquina 2:
 - Sistema Operativo: Windows 10 Home
 - IP en red privada: 192.168.1.36
 - Sistemas desplegados:
-          * Servidor Java
-          * Cliente 1
+1. Servidor Java
+2. Cliente 1
 
 ## Funcionamiento del sistema distribuido:
 
