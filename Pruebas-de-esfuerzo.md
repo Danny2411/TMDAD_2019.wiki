@@ -27,5 +27,5 @@ El resultado es correcto. No hay retardos, y la recepción respeta el orden en t
 
 ![Usuarios concurrentes reales](https://github.com/Danny2411/TMDAD_2019/blob/master/measures/max_users_264.png)
 
-Cabe destacar que, uniendo estas pruebas locales con las pruebas distribuidas, se puede llegar a tener muchos más clientes, ya que el límite lo marca el navegador, que dispone de menos capacidad.
+Cabe destacar que, uniendo estas pruebas locales con las pruebas distribuidas, se puede alcanzar un grado de prueba de robustez mayor.
 
