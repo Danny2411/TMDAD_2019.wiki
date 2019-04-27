@@ -15,9 +15,9 @@ A continuación se presenta una gráfica tiempo - usuarios, para observar el efe
 Tras estas pruebas, se ha realizado una prueba con conexiones reales de los clientes. Para ello, primero se automatiza un _script_ (_batch_, en Windows) que lanza un número de usuarios con el nombre "UserX". De esta forma, luego el servidor simulará el intercambio de mensajes (permitiendo recibir mensajes sin tener que escribir uno a uno en el navegador).
 
 ### SCRIPT AUTOMATIZADO
-	for /l %%x in (1, 1, 500) do (
-             start chrome "http://localhost:4567/?u=d" -incognito
-        )
+for /l %%x in (1, 1, 500) do (
+   start chrome "http://localhost:4567/?u=d" -incognito
+)
 
 El resultado es correcto. No hay retardos, y la recepción respeta el orden en todos nodos. Las pruebas con 100 y 200 sesiones concurrentes es correcta. No obstante, el límite que el navegador es capaz de soportar es de 264 usuarios.
 
