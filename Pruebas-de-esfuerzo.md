@@ -17,11 +17,11 @@ Tras estas pruebas, se ha realizado una prueba con conexiones reales de los clie
 ### SCRIPT AUTOMATIZADO
 ``
 for /l %%x in (1, 1, 500) do (
-   start chrome "http://localhost:4567/?u=d" -incognito
+    start chrome "http://localhost:4567/?u=d" -incognito
 )	
 ``
 
-El resultado es correcto. No hay retardos, y la recepción respeta el orden en todos nodos. Las pruebas con 100 y 200 sesiones concurrentes es correcta. No obstante, el límite que el navegador es capaz de soportar es de 264 usuarios.
+El resultado es correcto. No hay retardos, y la recepción respeta el orden en todos nodos. Las pruebas con 100 y 200 sesiones concurrentes es correcta. No obstante, el servidor rechaza las conexiones posteriores a los 264 primeros clientes.
 
 ![Usuarios concurrentes reales](https://github.com/Danny2411/TMDAD_2019/blob/master/measures/100_users_1.png)
 
